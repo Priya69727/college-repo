@@ -1,0 +1,6 @@
+com/platform/usermanagement/model/User.class
+com/platform/usermanagement/model/Role.class
+com/platform/usermanagement/model/Alumni.class
+com/platform/usermanagement/model/Student.class
+com/platform/usermanagement/repository/UserRepository.class
+com/platform/usermanagement/service/UserService.class
